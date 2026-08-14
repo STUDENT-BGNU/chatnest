@@ -1,0 +1,54 @@
+name: chatnest
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.12.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Firebase
+  firebase_core: ^4.13.0
+  firebase_auth: ^6.5.7
+  firebase_database: ^12.4.7
+  firebase_storage: ^13.4.6
+  firebase_messaging: ^16.5.0
+
+  # State management
+  provider: ^6.1.2
+
+  # AI
+  google_generative_ai: ^0.4.6
+
+  # Config / secrets
+  flutter_dotenv: ^5.1.0
+
+  # Google authentication
+  google_sign_in: ^6.2.1
+
+  # Media & files
+  image_picker: ^1.0.7
+  file_picker: ^10.3.3
+  cached_network_image: ^3.3.1
+
+  # Utils
+  intl: ^0.19.0
+  uuid: ^4.3.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - .env
